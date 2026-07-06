@@ -1,0 +1,269 @@
+{
+  "theme": "flat-motion-graphics",
+  "cuts": [
+    {
+      "id": "s0",
+      "source": "",
+      "in_seconds": 0.0,
+      "out_seconds": 3.6,
+      "backgroundImage": "xzy/stock/kaipan.jpg",
+      "backgroundOverlay": 0.4,
+      "type": "hero_title",
+      "text": "蟹庄园",
+      "subtitle": "秋风起 · 蟹脚痒",
+      "accentColor": "#F5B942",
+      "subtitleColor": "#F0D9A8",
+      "underlineColor": "#F5B942"
+    },
+    {
+      "id": "s1",
+      "source": "",
+      "in_seconds": 3.6,
+      "out_seconds": 8.4,
+      "backgroundImage": "xzy/stock/hairy_crab.jpg",
+      "backgroundOverlay": 0.4,
+      "type": "text_card",
+      "text": "当天现捞 鲜活直达",
+      "color": "#F8FAFC"
+    },
+    {
+      "id": "s2",
+      "source": "",
+      "in_seconds": 8.4,
+      "out_seconds": 11.7,
+      "backgroundImage": "xzy/stock/chinese_mitten_crab.jpg",
+      "backgroundOverlay": 0.4,
+      "type": "text_card",
+      "text": "蟹卡 全国通兑",
+      "color": "#F8FAFC"
+    },
+    {
+      "id": "s3",
+      "source": "",
+      "in_seconds": 11.7,
+      "out_seconds": 15.0,
+      "backgroundImage": "xzy/stock/steamed_crab.jpg",
+      "backgroundOverlay": 0.4,
+      "type": "text_card",
+      "text": "中秋团圆 就送蟹庄园",
+      "color": "#F8FAFC"
+    }
+  ],
+  "overlays": [],
+  "captions": [
+    {
+      "word": "秋",
+      "startMs": 405,
+      "endMs": 655
+    },
+    {
+      "word": "风",
+      "startMs": 655,
+      "endMs": 925
+    },
+    {
+      "word": "起，",
+      "startMs": 925,
+      "endMs": 1565
+    },
+    {
+      "word": "蟹",
+      "startMs": 1675,
+      "endMs": 1985
+    },
+    {
+      "word": "脚",
+      "startMs": 1985,
+      "endMs": 2265
+    },
+    {
+      "word": "痒。",
+      "startMs": 2265,
+      "endMs": 2665
+    },
+    {
+      "word": "蟹",
+      "startMs": 3609,
+      "endMs": 3879
+    },
+    {
+      "word": "庄",
+      "startMs": 3879,
+      "endMs": 4119
+    },
+    {
+      "word": "园",
+      "startMs": 4119,
+      "endMs": 4239
+    },
+    {
+      "word": "的",
+      "startMs": 4239,
+      "endMs": 4359
+    },
+    {
+      "word": "大",
+      "startMs": 4359,
+      "endMs": 4529
+    },
+    {
+      "word": "闸",
+      "startMs": 4529,
+      "endMs": 4759
+    },
+    {
+      "word": "蟹，",
+      "startMs": 4759,
+      "endMs": 5139
+    },
+    {
+      "word": "当",
+      "startMs": 5389,
+      "endMs": 5569
+    },
+    {
+      "word": "天",
+      "startMs": 5569,
+      "endMs": 5779
+    },
+    {
+      "word": "现",
+      "startMs": 5779,
+      "endMs": 6059
+    },
+    {
+      "word": "捞，",
+      "startMs": 6059,
+      "endMs": 6399
+    },
+    {
+      "word": "鲜",
+      "startMs": 6499,
+      "endMs": 6769
+    },
+    {
+      "word": "活",
+      "startMs": 6769,
+      "endMs": 6999
+    },
+    {
+      "word": "直",
+      "startMs": 6999,
+      "endMs": 7199
+    },
+    {
+      "word": "达。",
+      "startMs": 7199,
+      "endMs": 7599
+    },
+    {
+      "word": "一",
+      "startMs": 8375,
+      "endMs": 8535
+    },
+    {
+      "word": "张",
+      "startMs": 8535,
+      "endMs": 8695
+    },
+    {
+      "word": "蟹",
+      "startMs": 8695,
+      "endMs": 8955
+    },
+    {
+      "word": "卡，",
+      "startMs": 8955,
+      "endMs": 9385
+    },
+    {
+      "word": "全",
+      "startMs": 9535,
+      "endMs": 9815
+    },
+    {
+      "word": "国",
+      "startMs": 9815,
+      "endMs": 10015
+    },
+    {
+      "word": "门",
+      "startMs": 10015,
+      "endMs": 10185
+    },
+    {
+      "word": "店",
+      "startMs": 10185,
+      "endMs": 10395
+    },
+    {
+      "word": "通",
+      "startMs": 10395,
+      "endMs": 10645
+    },
+    {
+      "word": "兑。",
+      "startMs": 10645,
+      "endMs": 10965
+    },
+    {
+      "word": "中",
+      "startMs": 11752,
+      "endMs": 11962
+    },
+    {
+      "word": "秋",
+      "startMs": 11962,
+      "endMs": 12212
+    },
+    {
+      "word": "团",
+      "startMs": 12212,
+      "endMs": 12452
+    },
+    {
+      "word": "圆，",
+      "startMs": 12452,
+      "endMs": 12882
+    },
+    {
+      "word": "就",
+      "startMs": 13052,
+      "endMs": 13271
+    },
+    {
+      "word": "送",
+      "startMs": 13271,
+      "endMs": 13572
+    },
+    {
+      "word": "蟹",
+      "startMs": 13572,
+      "endMs": 13942
+    },
+    {
+      "word": "庄",
+      "startMs": 13942,
+      "endMs": 14232
+    },
+    {
+      "word": "园。",
+      "startMs": 14232,
+      "endMs": 14592
+    }
+  ],
+  "audio": {
+    "narration": {
+      "src": "xzy/narration.mp3",
+      "volume": 1.0
+    },
+    "music": {
+      "src": "xzy/bgm.mp3",
+      "volume": 0.11,
+      "offsetSeconds": 0,
+      "fadeInSeconds": 1.5,
+      "fadeOutSeconds": 2.5,
+      "loop": true
+    }
+  }
+}

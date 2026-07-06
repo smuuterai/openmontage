@@ -1,0 +1,160 @@
+{
+  "code": 20000000,
+  "data": {
+    "audio_url": "https://lf26-lab-speech-tt-sign.bytespeech.com/tos-cn-o-14155/ooxqOakAPoDkiDNiVdB52gITpAgAKBNcLLADE?x-expires=1783252061&x-signature=Mmn5Sw6UkLnjo9ufrUunBLy7q0I%3D",
+    "req_text_length": 27,
+    "sentences": [
+      {
+        "endTime": 4.725,
+        "startTime": 0.415,
+        "text": "蟹庄园，鲜活直达，蟹卡全国通兑。",
+        "words": [
+          {
+            "confidence": 0.9173941,
+            "endTime": 0.755,
+            "startTime": 0.415,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.95838153,
+            "endTime": 1.035,
+            "startTime": 0.755,
+            "word": "庄"
+          },
+          {
+            "confidence": 0.95455235,
+            "endTime": 1.415,
+            "startTime": 1.035,
+            "word": "园，"
+          },
+          {
+            "confidence": 0.71008945,
+            "endTime": 1.825,
+            "startTime": 1.525,
+            "word": "鲜"
+          },
+          {
+            "confidence": 0.90190053,
+            "endTime": 2.065,
+            "startTime": 1.825,
+            "word": "活"
+          },
+          {
+            "confidence": 0.78996646,
+            "endTime": 2.275,
+            "startTime": 2.065,
+            "word": "直"
+          },
+          {
+            "confidence": 0.9514317,
+            "endTime": 2.755,
+            "startTime": 2.275,
+            "word": "达，"
+          },
+          {
+            "confidence": 0.8458938,
+            "endTime": 3.275,
+            "startTime": 2.975,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.8895191,
+            "endTime": 3.625,
+            "startTime": 3.275,
+            "word": "卡"
+          },
+          {
+            "confidence": 0.8983029,
+            "endTime": 3.935,
+            "startTime": 3.665,
+            "word": "全"
+          },
+          {
+            "confidence": 0.9552437,
+            "endTime": 4.155,
+            "startTime": 3.935,
+            "word": "国"
+          },
+          {
+            "confidence": 0.93991053,
+            "endTime": 4.395,
+            "startTime": 4.155,
+            "word": "通"
+          },
+          {
+            "confidence": 0.91444176,
+            "endTime": 4.725,
+            "startTime": 4.395,
+            "word": "兑。"
+          }
+        ]
+      },
+      {
+        "endTime": 8.273,
+        "startTime": 5.553,
+        "text": "中秋团圆，就送蟹庄园。\n",
+        "words": [
+          {
+            "confidence": 0.88101107,
+            "endTime": 5.753,
+            "startTime": 5.553,
+            "word": "中"
+          },
+          {
+            "confidence": 0.8776006,
+            "endTime": 5.983,
+            "startTime": 5.753,
+            "word": "秋"
+          },
+          {
+            "confidence": 0.87357837,
+            "endTime": 6.273,
+            "startTime": 5.983,
+            "word": "团"
+          },
+          {
+            "confidence": 0.9095537,
+            "endTime": 6.663,
+            "startTime": 6.273,
+            "word": "圆，"
+          },
+          {
+            "confidence": 0.89927393,
+            "endTime": 6.983,
+            "startTime": 6.813,
+            "word": "就"
+          },
+          {
+            "confidence": 0.8982212,
+            "endTime": 7.293,
+            "startTime": 6.983,
+            "word": "送"
+          },
+          {
+            "confidence": 0.8543017,
+            "endTime": 7.622999999999999,
+            "startTime": 7.293,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.9552361,
+            "endTime": 7.903,
+            "startTime": 7.622999999999999,
+            "word": "庄"
+          },
+          {
+            "confidence": 0.9459891,
+            "endTime": 8.273,
+            "startTime": 7.903,
+            "word": "园。"
+          }
+        ]
+      }
+    ],
+    "synthesize_text_length": 27,
+    "task_id": "41f785ad-b365-47aa-88ef-9bb977e76d8d",
+    "task_status": 2,
+    "url_expire_time": 1783252061
+  },
+  "message": "ok"
+}

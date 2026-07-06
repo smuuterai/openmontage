@@ -1,0 +1,282 @@
+{
+  "code": 20000000,
+  "data": {
+    "audio_url": "https://lf3-lab-speech-tt-sign.bytespeech.com/tos-cn-o-14155/osHUbUAOlC4Epm1KBbAAdlhffEeAXFIDAwGEaJ?x-expires=1783257681&x-signature=%2BLQSRTnBdEVcgnojDnwqp7MgTjs%3D",
+    "req_text_length": 49,
+    "sentences": [
+      {
+        "endTime": 2.665,
+        "startTime": 0.405,
+        "text": "秋风起，蟹脚痒。",
+        "words": [
+          {
+            "confidence": 0.76322365,
+            "endTime": 0.655,
+            "startTime": 0.405,
+            "word": "秋"
+          },
+          {
+            "confidence": 0.9625126,
+            "endTime": 0.925,
+            "startTime": 0.655,
+            "word": "风"
+          },
+          {
+            "confidence": 0.8956728,
+            "endTime": 1.565,
+            "startTime": 0.925,
+            "word": "起，"
+          },
+          {
+            "confidence": 0.8922855,
+            "endTime": 1.985,
+            "startTime": 1.675,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.9182414,
+            "endTime": 2.265,
+            "startTime": 1.985,
+            "word": "脚"
+          },
+          {
+            "confidence": 0.7442589,
+            "endTime": 2.665,
+            "startTime": 2.265,
+            "word": "痒。"
+          }
+        ]
+      },
+      {
+        "endTime": 7.599,
+        "startTime": 3.609,
+        "text": "蟹庄园的大闸蟹，当天现捞，鲜活直达。",
+        "words": [
+          {
+            "confidence": 0.89887184,
+            "endTime": 3.879,
+            "startTime": 3.609,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.9484081,
+            "endTime": 4.119,
+            "startTime": 3.879,
+            "word": "庄"
+          },
+          {
+            "confidence": 0.8936421,
+            "endTime": 4.239,
+            "startTime": 4.119,
+            "word": "园"
+          },
+          {
+            "confidence": 0.8338477,
+            "endTime": 4.359,
+            "startTime": 4.239,
+            "word": "的"
+          },
+          {
+            "confidence": 0.9471358,
+            "endTime": 4.529,
+            "startTime": 4.359,
+            "word": "大"
+          },
+          {
+            "confidence": 0.93534935,
+            "endTime": 4.759,
+            "startTime": 4.529,
+            "word": "闸"
+          },
+          {
+            "confidence": 0.9034315,
+            "endTime": 5.139,
+            "startTime": 4.759,
+            "word": "蟹，"
+          },
+          {
+            "confidence": 0.9109197,
+            "endTime": 5.569,
+            "startTime": 5.389,
+            "word": "当"
+          },
+          {
+            "confidence": 0.94744307,
+            "endTime": 5.779,
+            "startTime": 5.569,
+            "word": "天"
+          },
+          {
+            "confidence": 0.9598279,
+            "endTime": 6.059,
+            "startTime": 5.779,
+            "word": "现"
+          },
+          {
+            "confidence": 0.87323403,
+            "endTime": 6.399,
+            "startTime": 6.059,
+            "word": "捞，"
+          },
+          {
+            "confidence": 0.9263914,
+            "endTime": 6.769,
+            "startTime": 6.4990000000000006,
+            "word": "鲜"
+          },
+          {
+            "confidence": 0.9031683,
+            "endTime": 6.9990000000000006,
+            "startTime": 6.769,
+            "word": "活"
+          },
+          {
+            "confidence": 0.86803406,
+            "endTime": 7.199,
+            "startTime": 6.9990000000000006,
+            "word": "直"
+          },
+          {
+            "confidence": 0.9530019,
+            "endTime": 7.599,
+            "startTime": 7.199,
+            "word": "达。"
+          }
+        ]
+      },
+      {
+        "endTime": 10.965,
+        "startTime": 8.375,
+        "text": "一张蟹卡，全国门店通兑。",
+        "words": [
+          {
+            "confidence": 0.8162399,
+            "endTime": 8.535,
+            "startTime": 8.375,
+            "word": "一"
+          },
+          {
+            "confidence": 0.9705327,
+            "endTime": 8.695,
+            "startTime": 8.535,
+            "word": "张"
+          },
+          {
+            "confidence": 0.87413096,
+            "endTime": 8.955,
+            "startTime": 8.695,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.93957543,
+            "endTime": 9.385,
+            "startTime": 8.955,
+            "word": "卡，"
+          },
+          {
+            "confidence": 0.9328409,
+            "endTime": 9.815,
+            "startTime": 9.535,
+            "word": "全"
+          },
+          {
+            "confidence": 0.9375095,
+            "endTime": 10.015,
+            "startTime": 9.815,
+            "word": "国"
+          },
+          {
+            "confidence": 0.82002705,
+            "endTime": 10.185,
+            "startTime": 10.015,
+            "word": "门"
+          },
+          {
+            "confidence": 0.9125395,
+            "endTime": 10.395,
+            "startTime": 10.185,
+            "word": "店"
+          },
+          {
+            "confidence": 0.9638046,
+            "endTime": 10.645,
+            "startTime": 10.395,
+            "word": "通"
+          },
+          {
+            "confidence": 0.9322748,
+            "endTime": 10.965,
+            "startTime": 10.645,
+            "word": "兑。"
+          }
+        ]
+      },
+      {
+        "endTime": 14.592,
+        "startTime": 11.752,
+        "text": "中秋团圆，就送蟹庄园。\n",
+        "words": [
+          {
+            "confidence": 0.9236231,
+            "endTime": 11.962,
+            "startTime": 11.752,
+            "word": "中"
+          },
+          {
+            "confidence": 0.88071984,
+            "endTime": 12.212,
+            "startTime": 11.962,
+            "word": "秋"
+          },
+          {
+            "confidence": 0.88972884,
+            "endTime": 12.452,
+            "startTime": 12.212,
+            "word": "团"
+          },
+          {
+            "confidence": 0.93504786,
+            "endTime": 12.882,
+            "startTime": 12.452,
+            "word": "圆，"
+          },
+          {
+            "confidence": 0.86076844,
+            "endTime": 13.271999999999998,
+            "startTime": 13.052,
+            "word": "就"
+          },
+          {
+            "confidence": 0.8870148,
+            "endTime": 13.572,
+            "startTime": 13.271999999999998,
+            "word": "送"
+          },
+          {
+            "confidence": 0.8379271,
+            "endTime": 13.942,
+            "startTime": 13.572,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.95580953,
+            "endTime": 14.232,
+            "startTime": 13.942,
+            "word": "庄"
+          },
+          {
+            "confidence": 0.9461479,
+            "endTime": 14.592,
+            "startTime": 14.232,
+            "word": "园。"
+          }
+        ]
+      }
+    ],
+    "synthesize_text_length": 49,
+    "task_id": "574d63a1-9207-4d1e-ac2c-d4c2a112df0d",
+    "task_status": 2,
+    "url_expire_time": 1783257681
+  },
+  "message": "ok"
+}

@@ -1,0 +1,99 @@
+{
+  "code": 20000000,
+  "data": {
+    "audio_url": "https://lf26-lab-speech-tt-sign.bytespeech.com/tos-cn-o-14155/o4EYlwebYgBQplKBQUGAfXMAX38AbEeAJAjRAn?x-expires=1783251214&x-signature=uDJd%2BJBA5fv2tU0KECmO5dJv%2Bec%3D",
+    "req_text_length": 16,
+    "sentences": [
+      {
+        "endTime": 3.665,
+        "startTime": 0.215,
+        "text": "蟹庄园，鲜活直达，蟹卡全国通兑。\n",
+        "words": [
+          {
+            "confidence": 0.9253825,
+            "endTime": 0.555,
+            "startTime": 0.215,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.9696745,
+            "endTime": 0.795,
+            "startTime": 0.555,
+            "word": "庄"
+          },
+          {
+            "confidence": 0.9566767,
+            "endTime": 1.105,
+            "startTime": 0.795,
+            "word": "园，"
+          },
+          {
+            "confidence": 0.75578386,
+            "endTime": 1.535,
+            "startTime": 1.245,
+            "word": "鲜"
+          },
+          {
+            "confidence": 0.8513313,
+            "endTime": 1.695,
+            "startTime": 1.535,
+            "word": "活"
+          },
+          {
+            "confidence": 0.8649562,
+            "endTime": 1.845,
+            "startTime": 1.695,
+            "word": "直"
+          },
+          {
+            "confidence": 0.9132294,
+            "endTime": 2.105,
+            "startTime": 1.845,
+            "word": "达，"
+          },
+          {
+            "confidence": 0.885092,
+            "endTime": 2.655,
+            "startTime": 2.405,
+            "word": "蟹"
+          },
+          {
+            "confidence": 0.89846164,
+            "endTime": 2.915,
+            "startTime": 2.655,
+            "word": "卡"
+          },
+          {
+            "confidence": 0.94686747,
+            "endTime": 3.155,
+            "startTime": 2.915,
+            "word": "全"
+          },
+          {
+            "confidence": 0.9583699,
+            "endTime": 3.285,
+            "startTime": 3.155,
+            "word": "国"
+          },
+          {
+            "confidence": 0.9804435,
+            "endTime": 3.475,
+            "startTime": 3.285,
+            "word": "通"
+          },
+          {
+            "confidence": 0.9305819,
+            "endTime": 3.665,
+            "startTime": 3.475,
+            "word": "兑。"
+          }
+        ]
+      }
+    ],
+    "synthesize_text_length": 16,
+    "task_id": "c2fc5f1b-b0b5-44d3-b69b-e9640e23610b",
+    "task_status": 2,
+    "url_expire_time": 1783251214
+  },
+  "message": "ok"
+}
